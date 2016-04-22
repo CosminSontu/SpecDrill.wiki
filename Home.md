@@ -6,7 +6,7 @@ Prerequisites:
 
 ## Steps
 
-1. Download SpecDrill sources 
+1. Download SpecDrill sources
 * if GitBash is installed, navigate to a chosen local folder and get sources by running following command:
     _ git clone https://github.com/CosminSontu/SpecDrill_
 
