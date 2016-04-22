@@ -7,10 +7,10 @@ Prerequisites:
 ## Steps
 
 1. get clone repository locally 
-if GitBash is installed, navigate to a chosen local folder and get sources by running following command:
-_ git clone https://github.com/CosminSontu/SpecDrill_
+* if GitBash is installed, navigate to a chosen local folder and get sources by running following command:
+    _ git clone https://github.com/CosminSontu/SpecDrill_
 
-if GitBash is not installed, click on **"Download Zip"** button of this repository and unzip it in a chosen local folder.
+* if GitBash is not installed, click on **"Download Zip"** button of this repository and unzip it in a chosen local folder.
 
 2. navigate to SpecDrill folder from your chosen location and open SpecDrill.sln with Visual Studio 2015
 
