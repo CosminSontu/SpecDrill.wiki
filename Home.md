@@ -8,7 +8,7 @@ Prerequisites:
 
 1. Download SpecDrill sources
 - if GitBash is installed, navigate to a chosen local folder and get sources by running following command:
-    _ git clone https://github.com/CosminSontu/SpecDrill_
+    git clone https://github.com/CosminSontu/SpecDrill
 
 - if GitBash is not installed, click on **"Download Zip"** button of this repository and unzip it in a chosen local folder.
 
