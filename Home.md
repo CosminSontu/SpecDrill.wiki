@@ -2,7 +2,6 @@
 
 Prerequisites:
 - Visual Studio 2015 _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
-- GitBash _(https://git-scm.com/downloads)_ **[OPTIONAL]**
 
 ## Steps
 
