@@ -13,10 +13,15 @@ Prerequisites:
 
 3. Install SpecDrill NuGet Package from www.nuget.org official feed (search SpecDrill)
 
-4. Start writing your tests. 
+4. Run provided GoogleSearchTests.ShouldHaveResultsWhenSearchingGoogle() test case. 
+
+5. Start writing your tests. 
 (Have a look at PageObjects folder for Page Object / Control Object examples and 
 at GoogleSearchTests.cs for a test example)
 
-**Note:** SpecDrill NuGet package also installs chrome driver NuGet package as a dependency, as a consequence **webdriver.browserDriver** setting in **specDrillConfig.json** points to chrome. Also the **webdriver.browserDriversPath** setting points to installed crhome driver package location.
+**Note:** SpecDrill NuGet package installs ChromeDriver NuGet package as a dependency.
+As a consequence in **specDrillConfig.json** file, 
+**webdriver.browserDriver** setting points to chrome 
+**webdriver.browserDriversPath** setting points to installed ChromeDriver package location.
 
 
