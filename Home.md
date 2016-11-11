@@ -12,7 +12,9 @@ Prerequisites:
 
 3. Install SpecDrill NuGet Package from www.nuget.org official feed (search SpecDrill)
 
-4. Start writing your tests. (Have a look [here](https://github.com/CosminSontu/SpecDrill/blob/master/SomeTests/GoogleSearchTests.cs) for an example)
+4. Start writing your tests. (Have a look 
+[here](https://github.com/CosminSontu/SpecDrill/blob/master/SomeTests/PageObjects/Test002/GoogleSearchPage.cs) for a page object example and 
+[here](https://github.com/CosminSontu/SpecDrill/blob/master/SomeTests/GoogleSearchTests.cs) for a test example)
 
 **Note:** You have to modify your **specDrillConfig.json** file changing **webdriver.browserDriver** for choosing your target browser. Make sure you point the framework to the folder that contains the appropriate driver by setting its path in **webdriver.browserDriversPath** setting._
 
