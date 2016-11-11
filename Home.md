@@ -21,7 +21,7 @@ at GoogleSearchTests.cs for a test example)
 
 **Note:** SpecDrill NuGet package installs ChromeDriver NuGet package as a dependency.
 As a consequence in **specDrillConfig.json** file, 
-**webdriver.browserDriver** setting points to chrome 
+**webdriver.browserDriver** setting points to chrome and
 **webdriver.browserDriversPath** setting points to installed ChromeDriver package location.
 
 
