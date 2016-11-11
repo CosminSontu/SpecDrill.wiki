@@ -8,7 +8,8 @@ Prerequisites:
 
 1. Create a new Unit Test project in Visual Studio (MsTest)
 
-1b. Make sure your newly created project targets .Net Framework 4.6.1 (setting is found in Project properties > Application > Target Framework)
+1b. Make sure your newly created project targets .Net Framework 4.6.1 
+(setting is found in Project properties > Application > Target Framework)
 
 2. Install SpecDrill NuGet Package from www.nuget.org official feed (search SpecDrill)
 
