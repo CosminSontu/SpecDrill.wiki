@@ -8,7 +8,9 @@ Prerequisites:
 
 1. Create a new Unit Test project in Visual Studio (MsTest)
 
-2. Install SpecDrill NuGet Package from www.nuget.org official feed
+1b. Make sure your newly created project targets .Net Framework 4.6.1 (setting is found in Project properties > Application > Target Framework)
+
+2. Install SpecDrill NuGet Package from www.nuget.org official feed (search SpecDrill)
 
 3. Start writing your tests. (Have a look [here](https://github.com/CosminSontu/SpecDrill/blob/master/SomeTests/GoogleSearchTests.cs) for an example)
 
