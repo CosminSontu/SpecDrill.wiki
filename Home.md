@@ -2,6 +2,7 @@
 
 Prerequisites:
 - Visual Studio 2015 _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
+- Chrome browser _(https://www.google.com/chrome/browser/desktop/index.html)_
 
 ## Steps
 
@@ -12,9 +13,10 @@ Prerequisites:
 
 3. Install SpecDrill NuGet Package from www.nuget.org official feed (search SpecDrill)
 
-4. Start writing your tests. (Have a look 
-[here](https://github.com/CosminSontu/SpecDrill/blob/master/SomeTests/PageObjects/Test002/GoogleSearchPage.cs) for a page object example and 
-[here](https://github.com/CosminSontu/SpecDrill/blob/master/SomeTests/GoogleSearchTests.cs) for a test example)
+4. Start writing your tests. 
+(Have a look at PageObjects folder for Page Object / Control Object examples and 
+at GoogleSearchTests.cs for a test example)
 
-**Note:** You have to modify your **specDrillConfig.json** file changing **webdriver.browserDriver** for choosing your target browser. Make sure you point the framework to the folder that contains the appropriate driver by setting its path in **webdriver.browserDriversPath** setting._
+**Note:** SpecDrill NuGet package also installs chrome driver NuGet package as a dependency, as a consequence **webdriver.browserDriver** setting in **specDrillConfig.json** points to chrome. Also the **webdriver.browserDriversPath** setting points to installed crhome driver package location.
+
 
