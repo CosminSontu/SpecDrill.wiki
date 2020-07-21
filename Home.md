@@ -17,7 +17,8 @@ We will implement a small automation scenario:
 
 To Be Continued...
 
-# SpecDrill Setup Guide (v1.0.x - .NET Framework version - **Legacy**)
+# SpecDrill Setup Guide 
+# (v1.0.x - .NET Framework version - **Legacy**)
 
 Prerequisites:
 - Visual Studio 2015+ _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
