@@ -1,4 +1,5 @@
-# SpecDrill Setup Guide (v1.1.x - .NET Core 3.1 / .NET Standard 2.1)
+# SpecDrill Setup Guide 
+# (v1.1.x - .NET Core 3.1 / .NET Standard 2.1)
 
 Prerequisites:
 - Visual Studio 2019 v16.6+ _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
