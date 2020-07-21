@@ -1,7 +1,25 @@
-# SpecDrill Setup Guide
+# SpecDrill Setup Guide (v1.1.x - .NET Core 3.1 / .NET Standard 2.1)
 
 Prerequisites:
-- Visual Studio 2015 _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
+- Visual Studio 2019 v16.6+ _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
+- Chrome Browser  _(https://www.google.com/chrome/browser/desktop/index.html)_
+- Install .NET Core 3.1+ SDK
+- Create a new MsTest Test Project (.NET Core)
+- Install latest SpecDrill nuget package from nuget.org
+- Install latest SpecDrill.MsTest nuget package from nuget.org
+- Install latest SpecDrill.SpecFlow nuget package from nuget.org (will use MsTest as test runner) [optional]
+
+We will implement a small automation scenario:
+ 1. Go to google . com
+ 2. Search for "spec drill"
+ 3. Succeed if search results list contains a "Wikipedia" entry
+
+To Be Continued...
+
+# SpecDrill Setup Guide (v1.0.x - .NET Framework version - **Legacy**)
+
+Prerequisites:
+- Visual Studio 2015+ _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
 - Chrome browser _(https://www.google.com/chrome/browser/desktop/index.html)_
 
 ## Steps
