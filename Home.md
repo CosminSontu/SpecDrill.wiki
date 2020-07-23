@@ -42,6 +42,7 @@ For this you will create a new class called GoogleSearchPage under your PageObje
     `{`
         `public class GoogleSearchPage : WebPage`
         `{`
+
             `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/div/div/input[@role='combobox']")]`
             `public IElement TxtSearch { get; private set; }`
 
