@@ -41,14 +41,13 @@ For this you will create a new class called GoogleSearchPage under your PageObje
 `using SpecDrill.SecondaryPorts.AutomationFramework;`
 
 `namespace SpecDrillTutorial.PageObjects`
+
 `{`
 
     `public class GoogleSearchPage : WebPage`
 
     `{`
-
         `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/div/div/input[@role='combobox']")]`
-
         `public IElement TxtSearch { get; private set; }`
 
 
