@@ -28,6 +28,7 @@ For the aforementioned scenario, we are accessing 2 pages and we will define a w
 Let's write some code!
 1. First we will define the Google search page PageObject.
 * Let's create the PageObject folder in our project to store our PageObjects:
+
 ![PageObject folder will store your SpecDrill page objects](https://raw.githubusercontent.com/CosminSontu/SpecDrill/master/content/wiki/pageObject_folder.jpg)
 Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
 
