@@ -1,19 +1,19 @@
 # SpecDrill
 
-## SpecDrill is an opinionated interface test automation framework. It embodies proven patterns (PageObject) to make user interface automation easier.
-## It uses a simplified programming model which eliminates boilerplate code.
-## The aim of SpecDrill is to be easy to adopt and use without previous test automation experience. Within a team, ideally, 
-## SpecDrill is used by both testers and developers.
+_SpecDrill is an opinionated interface test automation framework. It embodies proven patterns (PageObject) to make user interface automation easier._
+_It uses a simplified programming model which eliminates boilerplate code._
+_The aim of SpecDrill is to be easy to adopt and use without previous test automation experience. Within a team, ideally, _
+_SpecDrill is used by both testers and developers._
 
-Specdrill programming model is designed to support multiple test interfaces:
+* Specdrill programming model is designed to support multiple test interfaces:
   Currently supported: Web, Mobile
   Planned: REST
 
-SpecDrill is designed to be able to leverage various test frameworks.
+* SpecDrill is designed to be able to leverage various test frameworks.
   Currently supported: WebDriver
   Planned: -
 
-SpecDrill is designed to be used with any test run framework.
+* SpecDrill is designed to be used with any test run framework.
   Currently supported: MSTest, SpecFlow
   Planned: XUnit, Gauge
 
