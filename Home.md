@@ -40,6 +40,7 @@ For this you will create a new class called GoogleSearchPage under your PageObje
     `using SpecDrill.SecondaryPorts.AutomationFramework;`
     `namespace SpecDrillTutorial.PageObjects`
     `{`
+
         `public class GoogleSearchPage : WebPage`
         `{`
 
