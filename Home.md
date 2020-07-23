@@ -30,6 +30,7 @@ Let's write some code!
 * Let's create the PageObject folder in our project to store our PageObjects:
 
 ![PageObject folder will store your SpecDrill page objects](https://raw.githubusercontent.com/CosminSontu/SpecDrill/master/content/wiki/pageObject_folder.jpg)
+
 Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
 
 2. Now that we have a place to store the page objects we will create the GoogleSearchPage page object. 
