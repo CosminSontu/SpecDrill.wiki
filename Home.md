@@ -36,25 +36,19 @@ Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
 2. Now that we have a place to store the page objects we will create the GoogleSearchPage page object. 
 For this you will create a new class called GoogleSearchPage under your PageObject folder
 
-`using SpecDrill;`
-
-`using SpecDrill.SecondaryPorts.AutomationFramework;`
-
-`namespace SpecDrillTutorial.PageObjects`
-
-`{`
-
-    `public class GoogleSearchPage : WebPage`
-
+    `using SpecDrill;`
+    `using SpecDrill.SecondaryPorts.AutomationFramework;`
+    `namespace SpecDrillTutorial.PageObjects`
     `{`
-        `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/div/div/input[@role='combobox']")]`
-        `public IElement TxtSearch { get; private set; }`
+        `public class GoogleSearchPage : WebPage`
+        `{`
+            `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/div/div/input[@role='combobox']")]`
+            `public IElement TxtSearch { get; private set; }`
 
-
-        `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/center/input[@name='btnK']")]`
-        `public INavigationElement<GoogleSearchResultsPage> BtnSearch { get; private set; }`
+            `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/center/input[@name='btnK']")]`
+            `public INavigationElement<GoogleSearchResultsPage> BtnSearch { get; private set; }`
+        `}`
     `}`
-`}`
 
 
 ***
