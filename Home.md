@@ -34,7 +34,7 @@ Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
 2. Now that we have a place to store the page objects we will create the GoogleSearchPage page object. 
 For this you will create a new class called GoogleSearchPage under your PageObject folder with following contents:
 
-https://github.com/CosminSontu/SpecDrill/blob/b7b74f4b26894fd6176d85fbdd3d83ecd7fb03d8/SpecDrill.Samples.MsTest/PageObjects/GoogleSearchPage.cs#L1-L13
+[https://github.com/CosminSontu/SpecDrill/blob/b7b74f4b26894fd6176d85fbdd3d83ecd7fb03d8/SpecDrill.Samples.MsTest/PageObjects/GoogleSearchPage.cs#L1-L13](snip)
 
 <script src="https://gist.github.com/CosminSontu/c9c010eaf279130fa784dcfc624df361.js"></script>
 
