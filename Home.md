@@ -15,7 +15,44 @@ We will implement a small automation scenario:
  2. Search for "spec drill"
  3. Succeed if search results list contains a "Wikipedia" entry
 
-To Be Continued...
+Now that we decided our test scenario, we need to identify our pages and the ui controls we will interact with.
+For the aforementioned scenario, we are accessing 2 pages and we will define a web control for the repeated search result markup:
+1. Google search page <<Page>>
+     - search terms textbox
+     - search button
+2. Google search results <<Page>>
+     - list of (Google search result <<Control>>)
+
+***
+
+Let's write some code!
+1. First we will define the Google search page PageObject.
+* Let's create the PageObject folder in our project to store our PageObjects:
+![PageObject folder will store your SpecDrill page objects](https://raw.githubusercontent.com/CosminSontu/SpecDrill/master/content/wiki/pageObject_folder.jpg)
+Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
+
+2. Now that we have a place to store the page objects we will create the GoogleSearchPage page object. 
+For this you will create a new class called GoogleSearchPage under your PageObject folder
+
+`using SpecDrill;`
+`using SpecDrill.SecondaryPorts.AutomationFramework;`
+
+`namespace SpecDrillTutorial.PageObjects`
+`{`
+    `public class GoogleSearchPage : WebPage`
+    `{`
+        `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/div/div/input[@role='combobox']")]`
+        `public IElement TxtSearch { get; private set; }`
+
+        `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/center/input[@name='btnK']")]`
+        `public INavigationElement<GoogleSearchResultsPage> BtnSearch { get; private set; }`
+    `}`
+`}`
+
+
+***
+
+***
 
 # SpecDrill Setup Guide 
 # (v1.0.x - .NET Framework version - **Legacy**)
@@ -45,3 +82,5 @@ As a consequence in **specDrillConfig.json** file,
 **webdriver.browserDriversPath** setting points to installed ChromeDriver package location.
 
 
+
+***
