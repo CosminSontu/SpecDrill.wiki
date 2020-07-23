@@ -19,4 +19,4 @@ SpecDrill is designed to be used with any test run framework.
 QuickStart Guides:
 
 * [.NET Core QuickStart Guide](https://github.com/CosminSontu/SpecDrill/wiki/SpecDrill-.NET-Core-QuickStart-Guide)
-* [.NET Framework QuickStart Guide (Versions 1.0.x) (DEPRECATED)] (https://github.com/CosminSontu/SpecDrill/wiki/SpecDrill-.NET-Framework-QuickStart-Guide)
+* [.NET Framework QuickStart Guide (Versions 1.0.x) (DEPRECATED)](https://github.com/CosminSontu/SpecDrill/wiki/SpecDrill-.NET-Framework-QuickStart-Guide)
