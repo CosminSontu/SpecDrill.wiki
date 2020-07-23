@@ -37,8 +37,11 @@ Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
 For this you will create a new class called GoogleSearchPage under your PageObject folder
 
     `using SpecDrill;`
+
     `using SpecDrill.SecondaryPorts.AutomationFramework;`
+
     `namespace SpecDrillTutorial.PageObjects`
+
     `{`
 
         `public class GoogleSearchPage : WebPage`
@@ -50,6 +53,7 @@ For this you will create a new class called GoogleSearchPage under your PageObje
             `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/center/input[@name='btnK']")]`
             `public INavigationElement<GoogleSearchResultsPage> BtnSearch { get; private set; }`
         `}`
+
     `}`
 
 
