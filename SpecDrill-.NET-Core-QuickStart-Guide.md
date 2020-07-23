@@ -29,7 +29,8 @@ For the aforementioned scenario, we are accessing 2 pages and we will define a w
 
 ***
 
-## Let's write some code. You noticed right, the code is in picture format and this is intentional since I want you to type it and get the real feel of using the framework!
+## Let's write some code. 
+You noticed right, the code is in picture format and this is intentional since I want you to type it and get the real feel of using the framework!
 
 ### 1. First we will define the Google search page PageObject.
 * Let's create the PageObject folder in our project so we have a place to add our PageObjects:
