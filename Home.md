@@ -6,15 +6,21 @@ _The aim of SpecDrill is to be easy to adopt and use without previous test autom
 _SpecDrill is used by both testers and developers._
 
 * Specdrill programming model is designed to support multiple test interfaces:
+
   Currently supported: Web, Mobile
+
   Planned: REST
 
 * SpecDrill is designed to be able to leverage various test frameworks.
+
   Currently supported: WebDriver
+
   Planned: -
 
 * SpecDrill is designed to be used with any test run framework.
+
   Currently supported: MSTest, SpecFlow
+
   Planned: XUnit, Gauge
 
 ## QuickStart Guides:
