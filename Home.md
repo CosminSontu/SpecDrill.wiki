@@ -6,16 +6,14 @@ Prerequisites:
 - Chrome Browser  _(https://www.google.com/chrome/browser/desktop/index.html)_
 - Install .NET Core 3.1+ SDK
 - Create a new MsTest Test Project (.NET Core)
-- Install latest SpecDrill nuget package from nuget.org
 - Install latest SpecDrill.MsTest nuget package from nuget.org
-- Install latest SpecDrill.SpecFlow nuget package from nuget.org (will use MsTest as test runner) [optional]
 
 We will implement a small automation scenario:
  1. Go to google . com
  2. Search for "spec drill"
  3. Succeed if search results list contains a "Wikipedia" entry
 
-Now that we decided our test scenario, we need to identify our pages and the ui controls we will interact with.
+Now that we decided our test scenario, we need to identify our pages and the UI controls we will interact with.
 For the aforementioned scenario, we are accessing 2 pages and we will define a web control for the repeated search result markup:
 1. Google search page <<Page>>
      - search terms textbox
@@ -34,27 +32,18 @@ Let's write some code!
 Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
 
 2. Now that we have a place to store the page objects we will create the GoogleSearchPage page object. 
-For this you will create a new class called GoogleSearchPage under your PageObject folder
+For this you will create a new class called GoogleSearchPage under your PageObject folder with following contents:
 
-    `using SpecDrill;`
+https://github.com/CosminSontu/SpecDrill/blob/b7b74f4b26894fd6176d85fbdd3d83ecd7fb03d8/SpecDrill.Samples.MsTest/PageObjects/GoogleSearchPage.cs#L1-L13
 
-    `using SpecDrill.SecondaryPorts.AutomationFramework;`
-
-    `namespace SpecDrillTutorial.PageObjects`
-
-    `{`
-
-        `public class GoogleSearchPage : WebPage`
-        `{`
-
-            `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/div/div/input[@role='combobox']")]`
-            `public IElement TxtSearch { get; private set; }`
-
-            `[Find(By.XPath, "/html//form[@id='tsf']/div/div/div/center/input[@name='btnK']")]`
-            `public INavigationElement<GoogleSearchResultsPage> BtnSearch { get; private set; }`
-        `}`
-
-    `}`
+Note: What makes this class a SpecDrill page object is the fact that it derives from WebPage class.
+You can also see [Find] annotations which allow you to specify web elements selectors.
+The types used for declaring the elements you will interact with are important:
+IElement denotes a regular web element
+INavigationElement indicates that clicking this element you will navigate to a different page (GoogleSearchResultsPage).
+Currently this page does not exist. Writing code this way is called "Programming by intention".
+3. Let's now define our GoogleSearchResultsPage page object (same procedure used for step 2).
+GoogleSearchResultsPage.cs contents:
 
 
 ***
