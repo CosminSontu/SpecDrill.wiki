@@ -1,30 +1,22 @@
-# SpecDrill Setup Guide 
-# (v1.0.x - .NET Framework version - **Legacy**)
+# SpecDrill
 
-Prerequisites:
-- Visual Studio 2015+ _(https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)_
-- Chrome browser _(https://www.google.com/chrome/browser/desktop/index.html)_
+SpecDrill is an opinionated interface test automation framework. It embodies proven patterns (PageObject) to make user interface automation easier.
+It uses a simplified programming model which eliminates boilerplate code.
+The aim of SpecDrill is to be easy to adopt and use without previous test automation experience. Within a team, ideally, SpecDrill is used by both 
 
-## Steps
+Specdrill programming model is designed to support multiple test interfaces:
+  Currently supported: Web, Mobile
+  Planned: REST
 
-1. Create a new Unit Test project in Visual Studio (MsTest)
+SpecDrill is designed to be able to leverage various test frameworks.
+  Currently supported: WebDriver
+  Planned: -
 
-2. Make sure your newly created project targets .Net Framework 4.6.1 
-(setting is found in Project properties > Application > Target Framework)
+SpecDrill is designed to be used with any test run framework.
+  Currently supported: MSTest, SpecFlow
+  Planned: XUnit, Gauge
 
-3. Install SpecDrill NuGet Package from www.nuget.org official feed (search SpecDrill)
+QuickStart Guides:
 
-4. Run provided GoogleSearchTests.ShouldHaveResultsWhenSearchingGoogle() test case. 
-
-5. Start writing your tests. 
-(Have a look at PageObjects folder for Page Object / Control Object examples and 
-at GoogleSearchTests.cs for a test example)
-
-**Note:** SpecDrill NuGet package installs ChromeDriver NuGet package as a dependency.
-As a consequence in **specDrillConfig.json** file, 
-**webdriver.browserDriver** setting points to chrome and
-**webdriver.browserDriversPath** setting points to installed ChromeDriver package location.
-
-You can now run the test!
-
-***
+* [.NET Core QuickStart Guide](https://github.com/CosminSontu/SpecDrill/wiki/SpecDrill-.NET-Core-QuickStart-Guide)
+* [.NET Framework QuickStart Guide (Versions 1.0.x) (DEPRECATED)] (https://github.com/CosminSontu/SpecDrill/wiki/SpecDrill-.NET-Framework-QuickStart-Guide)
