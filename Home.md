@@ -19,7 +19,7 @@ _SpecDrill is used by both testers and developers._
 
 * SpecDrill is designed to be used with any test run framework.
 
-  Currently supported: MSTest, SpecFlow
+  Currently supported: MsTest, SpecFlow
 
   Planned: XUnit, Gauge
 
