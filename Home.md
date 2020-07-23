@@ -37,7 +37,9 @@ Note: As you can see I created a MsTest Test project called SpecDrillTutorial.
 For this you will create a new class called GoogleSearchPage under your PageObject folder
 
 `using SpecDrill;`
+
 `using SpecDrill.SecondaryPorts.AutomationFramework;`
+
 `namespace SpecDrillTutorial.PageObjects`
 `{`
 
