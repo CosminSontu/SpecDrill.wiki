@@ -36,6 +36,8 @@ For this you will create a new class called GoogleSearchPage under your PageObje
 
 https://github.com/CosminSontu/SpecDrill/blob/b7b74f4b26894fd6176d85fbdd3d83ecd7fb03d8/SpecDrill.Samples.MsTest/PageObjects/GoogleSearchPage.cs#L1-L13
 
+<script src="https://gist.github.com/CosminSontu/c9c010eaf279130fa784dcfc624df361.js"></script>
+
 Note: What makes this class a SpecDrill page object is the fact that it derives from WebPage class.
 You can also see [Find] annotations which allow you to specify web elements selectors.
 The types used for declaring the elements you will interact with are important:
