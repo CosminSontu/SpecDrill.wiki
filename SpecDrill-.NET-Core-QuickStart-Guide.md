@@ -98,3 +98,5 @@ This is done by changing config as follows:
 * Specify the entry point for our test, the google search page, in homepages section of configuration file:
 
 ![GoogleSearchPage page object](https://raw.githubusercontent.com/CosminSontu/SpecDrill/master/content/wiki/config_addingGSPEntryPoint.jpg)
+
+You can now run the test.
