@@ -46,13 +46,13 @@ For this you will create a new class called GoogleSearchPage under your PageObje
 
 **Note:** _What makes this class a SpecDrill page object is the fact that it derives from WebPage class._
 
-_You can also see [Find] annotations which allow you to specify web elements selectors._
+_You can also see **[Find]** annotations which allow you to specify web elements selectors._
 
 _The types used for declaring the elements you will interact with are important:_
 
-* _IElement denotes a regular web element_
+* _**IElement** denotes a regular web element_
 
-* _INavigationElement indicates that clicking this element you will navigate to a different page (GoogleSearchResultsPage)._
+* _**INavigationElement** indicates that clicking this element you will navigate to a different page (GoogleSearchResultsPage)._
 
 _Currently this page does not exist. Writing code this way is called "Programming by intention"._
 
