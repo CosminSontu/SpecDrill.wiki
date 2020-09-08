@@ -89,7 +89,7 @@ This is done by changing config as follows:
 * Create SpecDrill configuration file (specDrillConfig.json) and copy its contents from specDrillConfig.template.json linked file as a starting point.
 * [optional] you can perform the same operation for Logging configuration log4net.config with contents from log4net.template.config file.
 * make sure the configuration files have the following properties: _Build Action:_ **None**, _Copy to Output Directory:_ **Copy if newer**
-
+  **Note:** _In Visual Studio, you can access file's properties by selecting the file in Solution Explorer and pressing F4._
 ![GoogleSearchPage page object](https://raw.githubusercontent.com/CosminSontu/SpecDrill/master/content/wiki/config_locatingConfigFile.png)
 
 * Specify the browser driver path so the framework can locate it.
