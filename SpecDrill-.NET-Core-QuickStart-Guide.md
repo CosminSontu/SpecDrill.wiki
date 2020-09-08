@@ -15,7 +15,7 @@
 
 ## We will implement a small automation scenario:
  1. Go to google . com
- 2. Search for "spec drill"
+ 2. Search for "drill wiki"
  3. Succeed if search results list contains a "Wikipedia" entry
 
 ## Identifying our scenario's footprint
