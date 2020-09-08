@@ -86,7 +86,9 @@ After writing the automation code your class should look like this:
 
 This is done by changing config as follows:
 
-* Locate SpecDrill configuration file (specDrillConfig.json):
+* Create SpecDrill configuration file (specDrillConfig.json) by copying its contents from specDrillConfig.template.json linked file.
+* [optional] you can perform the same operation for Logging configuration log4net.config with contents from log4net.template.config file.
+* make sure the configuration files have the following properties: Build Action: None, Copy to Output Directory: Copy if newer
 
 ![GoogleSearchPage page object](https://raw.githubusercontent.com/CosminSontu/SpecDrill/master/content/wiki/config_locatingConfigFile.png)
 
