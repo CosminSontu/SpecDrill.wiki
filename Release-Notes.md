@@ -85,3 +85,5 @@
    - Waits are now fault tolerant
 ### v1.0.5
    - Fixed Issue #5 - Page load test fails for pages in iframe
+### v1.0.0 - 11.11.2016
+   - Initial Release 
