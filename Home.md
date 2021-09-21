@@ -23,7 +23,7 @@ _SpecDrill is used by both testers and developers._
 
   Planned: XUnit, Gauge
 
-## QuickStart Guides:
+## QuickStart Guides
 
 * [.NET Core QuickStart Guide](https://github.com/CosminSontu/SpecDrill/wiki/SpecDrill-.NET-Core-QuickStart-Guide)
 * [.NET Framework QuickStart Guide (Versions 1.0.x) (DEPRECATED)](https://github.com/CosminSontu/SpecDrill/wiki/SpecDrill-.NET-Framework-QuickStart-Guide)
