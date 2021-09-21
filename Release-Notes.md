@@ -1,6 +1,6 @@
 ## SpecDrill
 
-### v1.2.0
+### v1.2.0.520
    - Fixed Issue #41, #42: Added support for navigation to WebControl (e.g. css popups)
 ### v1.1.9
    - Added ShadowDom support (CssSelector only)
