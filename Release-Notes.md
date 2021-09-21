@@ -1,4 +1,4 @@
-SpecDrill
+### SpecDrill
 
 v1.2.0
    - Fixed Issue #41, #42: Added support for navigation to WebControl (e.g. css popups)
