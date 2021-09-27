@@ -1,5 +1,5 @@
 ## SpecDrill
-### v1.3.0.? - ??.09.2021
+### v1.3.0.? - ??.09.2021 [pending publish]
    - Upgraded to .NET 5
    - Fixed linux path handling in ConfigurationManager
    - removed log4net dependency
