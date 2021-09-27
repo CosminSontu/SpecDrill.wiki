@@ -1,5 +1,12 @@
 ## SpecDrill
-
+### v1.3.0.? - ??.09.2021
+   - Upgraded to .NET 5
+   - Fixed linux path handling in ConfigurationManager
+   - removed log4net dependency
+   - re-added support for pdf page text reading (via itext 7)
+   - replaced configuration and logging with .NET 5 implementations
+   - Breaking Change: logging is now performed using Logger.LogInformation(...) instead of Log.Info(...), also Log.Fatal(...) is now Logger.LogCritical(...) and the rule is Log.{Level}(...) -> Logger.Log{Level}(...), where Level is any log level defined in .NET 5 standard 
+Microsoft.Extensions.Logging.LogLevel (enum)
 ### v1.2.0.520 - 21.09.2021
    - Fixed Issue #41, #42: Added support for navigation to WebControl (e.g. css popups)
 ### v1.1.9
