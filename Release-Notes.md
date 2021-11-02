@@ -2,6 +2,7 @@
 ### v1.3.0.357 - 01.11.2021
    - Fixed starting extra browser driver instances issue for SpecFlow step classes.
    - Improved execution speed for NUnit (driver instantiated per fixture is now default behaviour)
+   - MsTest default behaviour is driver instance per test. ClassCleanup is not being called (seems to be a [bug](https://developercommunity.visualstudio.com/t/classcleanup-attribute-not-working-as-expected/322923) in MsTest )
 ### v1.3.0.284 - 02.10.2021 
    - Upgraded to .NET 5
    - Fixed linux path handling in ConfigurationManager
