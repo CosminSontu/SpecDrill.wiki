@@ -1,7 +1,8 @@
 ## SpecDrill
-### v1.3.0.357 - 11.01.2021
+### v1.3.0.357 - 01.11.2021
    - Fixed starting extra browser driver instances issue for SpecFlow step classes.
    - Improved execution speed for NUnit (driver instantiated per fixture is now default behaviour)
+### v1.3.0.284 - 02.11.2021 
    - Upgraded to .NET 5
    - Fixed linux path handling in ConfigurationManager
    - removed log4net dependency
