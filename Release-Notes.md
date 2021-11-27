@@ -1,7 +1,7 @@
 ## SpecDrill
 ### v1.3.0.519 - 27.11.2021
    - Upgraded to Webdriver 4.1.0
-   - Fixed breaking change -> JavascriptExecutor.ExecuteScript started returning ShadowRoot instances instead of Element 
+   - Fixed breaking change -> JavascriptExecutor.ExecuteScript started returning ShadowRoot instances instead of Element for returned shadow root DOM elements
    - Introduced internal ISearchable interface
 ### v1.3.0.357 - 01.11.2021
    - Fixed starting extra browser driver instances issue for SpecFlow step classes. (Issue #43)
